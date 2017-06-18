@@ -30,7 +30,7 @@ You can extend the following modules.
 ## Publish Plugin
 1. Upload your __init__.py to your own GitHub repository. 
 2. Create a README.md in your GitHub repository with a documentation for your plugin
-3. To publish your plugin write an email to manuel@craftbeerpi.com containing the following information (Your name, GitHub of your Plugin)
+3. To publish your plugin write an email to manuel@craftbeerpi.com containing the following information (Your name, GitHub URL of your Plugin)
 
  
  
