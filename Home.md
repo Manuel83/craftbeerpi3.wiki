@@ -1,1 +1,2 @@
-Welcome to the craftbeerpi3 wiki!
+Welcome to the CraftBeerPi 3.0 Wiki
+
