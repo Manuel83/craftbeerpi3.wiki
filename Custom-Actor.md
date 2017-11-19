@@ -5,6 +5,15 @@ from modules import cbpi
 from modules.core.props import Property
 from modules.core.hardware import ActorBase
 
+try:
+    import RPi.GPIO as GPIO
+
+    GPIO.setmode(GPIO.BCM)
+except Exception as e:
+    print e
+    pass
+
+
 @cbpi.actor
 class SampleActor(ActorBase):
     #custom property 
