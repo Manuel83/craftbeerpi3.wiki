@@ -10,8 +10,8 @@ List of available plugins can be found [here](https://github.com/Manuel83/craftb
 
 Install CBP3 commands
 ---------------------
-´git clone https://github.com/Manuel83/craftbeerpi3´
+`git clone https://github.com/Manuel83/craftbeerpi3`
 
-´cd /home/pi/craftbeerpi3´
+`cd /home/pi/craftbeerpi3`
 
-´sudo ./install.sh´
+`sudo ./install.sh`
