@@ -1,6 +1,6 @@
 ## How to develop a new plugin
 
-All plugins are in the folder `/home/pi/craftbeerp3/modules/plugins`.
+All plugins are in the folder `/home/pi/craftbeerpi3/modules/plugins`.
 Each folder is an own plugin.
 
 If you like to create a new plugin just create a new folder under `/home/pi/craftbeerp3/modules/plugins`
